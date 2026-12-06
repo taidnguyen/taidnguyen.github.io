@@ -67,12 +67,12 @@
 </ul></section>
 <section id="research" role="tabpanel" aria-labelledby="tab-research" tabindex="0"><ul>
 {% for post in site.categories.research %}
-  {% assign paper = post.preprint | default: post.arxiv | default: post.website | default: post.url %}
+  {% assign paper = post.openreview | default: post.preprint | default: post.arxiv | default: post.website | default: post.url %}
   <li>
     <h3><a href="{{ paper }}">{{ post.title | escape }}</a></h3>
     <p>{{ post.venue | replace: '<br>+ ', ' + ' }}</p>
     <p class="authors">{{ post.authors }}</p>
-    {% include work-links.html post=post keys='preprint arxiv code website blog huggingface press poster youtube' %}
+    {% include work-links.html post=post keys='openreview preprint arxiv code website blog huggingface press poster youtube' %}
   </li>
 {% endfor %}
 </ul></section>

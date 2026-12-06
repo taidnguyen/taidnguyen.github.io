@@ -32,7 +32,7 @@ h3 a { text-decoration:none; }
 h3 a:hover { text-decoration:underline; }
 small { white-space:nowrap; font-family:ui-monospace,monospace; }
 li p { margin:3px 0 0; color:var(--muted); }
-.oral { display:inline-block; margin-left:.2em; padding:.03em .45em; border:1px solid #adbed0; border-radius:3px; color:#234e77; font:600 .75rem/1.5 ui-monospace,monospace; vertical-align:.08em; }
+.oral { display:inline-block; margin-left:.2em; padding:.03em .45em; border:1px solid #d9a441; border-radius:3px; background:#fff4dc; color:#7a4b00; font:600 .75rem/1.5 ui-monospace,monospace; vertical-align:.08em; }
 .authors { font-size:.92rem; }
 .actions { margin-top:6px; }
 summary { cursor:pointer; color:var(--leaf); }
