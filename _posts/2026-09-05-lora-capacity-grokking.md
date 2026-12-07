@@ -1,6 +1,6 @@
 ---
 layout: post
-title:  "Memorization and Grokking in LoRA Adapters"
+title:  "Memorization Capacity and Grokking in LoRA Adapters"
 categories: research
 venue: "NeurIPS 2026 Pre-Training to Post-Training Workshop"
 authors: <strong>Nguyen Tai</strong>
